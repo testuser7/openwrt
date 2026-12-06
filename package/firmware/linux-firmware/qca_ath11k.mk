@@ -13,7 +13,7 @@ Package/ath11k-firmware-ipq5018 = $(call Package/firmware-default,IPQ5018 ath11k
 define Package/ath11k-firmware-ipq5018/install
 	$(INSTALL_DIR) $(1)/lib/firmware/ath11k/IPQ5018/hw1.0
 	$(INSTALL_DATA) \
-		$(PKG_BUILD_DIR)/ath11k/IPQ5018/hw1.0/* $(1)/lib/firmware/ath11k/IPQ5018/hw1.0/
+		$(PKG_BUILD_DIR)/ath11k/IPQ5018/hw1.0/*_fw.* $(1)/lib/firmware/ath11k/IPQ5018/hw1.0/
 endef
 $(eval $(call BuildPackage,ath11k-firmware-ipq5018))
 
@@ -21,7 +21,7 @@ Package/ath11k-firmware-ipq8074 = $(call Package/firmware-default,IPQ8074 ath11k
 define Package/ath11k-firmware-ipq8074/install
 	$(INSTALL_DIR) $(1)/lib/firmware/IPQ8074
 	$(INSTALL_DATA) \
-		$(PKG_BUILD_DIR)/ath11k/IPQ8074/hw2.0/* $(1)/lib/firmware/IPQ8074/
+		$(PKG_BUILD_DIR)/ath11k/IPQ8074/hw2.0/*_fw.* $(1)/lib/firmware/IPQ8074/
 endef
 $(eval $(call BuildPackage,ath11k-firmware-ipq8074))
 
